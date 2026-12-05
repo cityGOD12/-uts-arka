@@ -1,0 +1,190 @@
+/* ===awalan=== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  line-height: 1.6;
+}
+
+/* Pembungkus agar isi halaman rapi di tengah */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ===bagian head=== */
+header {
+  background-color: #000000;
+  padding: 20px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a {
+  background-color: #343434;
+  border-radius: 20px;
+  padding: 8px;
+  color: #cccccc;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+nav a:hover,
+nav a.aktif {
+  color: #ffffff;
+  border-bottom: 2px solid #ffffff;
+  background-color: #6f6f6f;
+}
+
+/* ===bagian profil=== */
+.foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;         
+  object-fit: cover;           
+  border: 6px solid #cccccc;
+}
+
+/* ===bagian beranda=== */
+.hero {
+  background-color: #eeeeee;
+  padding: 70px 0;
+}
+
+.hero .container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #444444;
+  margin-bottom: 20px;
+}
+
+/* ===bagian tombol=== */
+.tombol {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 10px 24px;
+  text-decoration: none;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.tombol:hover {
+  background-color: #555555;
+}
+
+/* ===bagian isi halaman=== */
+section {
+  padding: 50px 0;
+}
+
+section h2 {
+  margin-bottom: 20px;
+  border-bottom: 3px solid #000000;
+  display: inline-block;
+}
+
+/* ===bagian keahlian dan proyek=== */
+.kartu-wadah {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.kartu {
+  flex: 1;
+  min-width: 220px;
+  background-color: #f5f5f5;
+  border-radius: 20px;
+  border: 1px solid #cccccc;
+  padding: 20px;
+}
+
+.kartu:hover {
+  background-color: #aeaeae;
+}
+
+.kartu h3 {
+  margin-bottom: 8px;
+}
+
+.kartu p {
+  color: #444444;
+}
+
+/* ===bagian halaman tentang=== */
+.tentang {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.tentang p {
+  margin-bottom: 15px;
+}
+
+/* ===bagian form kontak=== */
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #999999;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+.info-kontak p {
+  margin-bottom: 8px;
+}
+
+/* ===bagian footer=== */
+footer {
+  background-color: #000000;
+  color: #cccccc;
+  text-align: center;
+  padding: 25px 0;
+  margin-top: 40px;
+}
+
+footer a {
+  text-decoration: none;
+  color: #ffffff;
+  margin: 0 8px;
+}
+
